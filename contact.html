@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | DreamSpace</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="announcement-bar">We would love to hear from you.</div>
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo"><span class="logo-icon">✿</span> DreamSpace</a>
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a><a href="explore-spaces.html">Explore Spaces</a>
+            <a href="furniture.html">Furniture</a><a href="inspiration.html">Inspiration</a>
+            <a href="about.html">About</a><a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="contact.html" class="contact-btn">Get In Touch</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="page-hero">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h1>We'd Love to Hear From You</h1>
+        <p>Have a question, suggestion or just want to say hello? Send us a message.</p>
+    </section>
+
+   <section class="section-padding contact-main-section">
+    <div class="container contact-page-layout">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's start a conversation.</h2>
+
+            <p class="contact-intro">
+                We are always happy to hear your thoughts about DreamSpace,
+                room decor and design inspiration.
+            </p>
+
+            <div class="contact-detail">
+                <span>✉</span>
+                <div>
+                    <h3>Email</h3>
+                    <p>hello@dreamspace.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>♡</span>
+                <div>
+                    <h3>Follow Your Style</h3>
+                    <p>Explore our pages for more home inspiration.</p>
+                </div>
+            </div>
+
+            <div class="contact-side-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900"
+                     alt="Beautiful cozy living room interior">
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <form class="contact-form" id="contactForm">
+
+            <div class="form-heading">
+                <p class="eyebrow">SEND US A MESSAGE</p>
+                <h2>We'd love to hear from you.</h2>
+            </div>
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject"
+                   placeholder="What is this about?" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="primary-btn">Send Message →</button>
+
+            <p id="formMessage" class="form-message"></p>
+
+        </form>
+
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div><a href="index.html" class="logo">✿ DreamSpace</a><p>Thoughtful spaces. Beautiful living.</p></div>
+        <div class="footer-links">
+            <a href="explore-spaces.html">Explore Spaces</a><a href="furniture.html">Furniture</a>
+            <a href="inspiration.html">Inspiration</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <p class="copyright">© 2026 DreamSpace. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+    const contactForm = document.getElementById("contactForm");
+    if (contactForm) {
+        contactForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("formMessage").textContent =
+                "Thank you! Your message has been prepared. This demo form does not send messages yet.";
+            contactForm.reset();
+        });
+    }
+</script>
+</body>
+</html>
